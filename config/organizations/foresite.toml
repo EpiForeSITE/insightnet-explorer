@@ -41,7 +41,7 @@ expertise = ["programming", "data analysis"]
 website = "https://oliviactl.net/"
 google_scholar = "https://scholar.google.com/citations?user=jg7b6koAAAAJ&hl=en"
 linkedin = "https://www.linkedin.com/in/olivia-banks-04981532a/"
-https://orcid.org/0009-0008-7611-6030
+orcid = "https://orcid.org/0009-0008-7611-6030"
 
 [[organization.researchers]]
 id = "makoto-jones"
